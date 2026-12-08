@@ -17,7 +17,7 @@ export const DEFAULT_ADMIN_ACCOUNT: AdminAccountData = {
   password: 'happytravel2026',
   firstName: 'Administración',
   lastName: 'Happy Travel',
-  phone: '+593 99 999 9999',
+  phone: '+593 98 454 3784',
   bio: 'Dirección General y Logística de Happy Travel — Transporte Privado Puerta a Puerta y Encomiendas en Ecuador.',
 };
 
@@ -57,6 +57,7 @@ export function verifyAdminCredentials(email: string, password: string): boolean
     cleanEmail === 'admin' ||
     cleanEmail === 'admin@happytravel.com' ||
     cleanEmail === 'admin@happytravel-ec.com' ||
+    cleanEmail === 'happytravel.ec593@gmail.com' ||
     cleanEmail === 'admin@vallelogistics.com' ||
     cleanEmail === 'admin@haciendaleplus.com';
 

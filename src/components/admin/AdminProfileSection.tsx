@@ -229,7 +229,7 @@ export const AdminProfileSection: React.FC = () => {
                     type="tel"
                     value={phone}
                     onChange={(e) => setPhone(e.target.value)}
-                    placeholder="+593 99 999 9999"
+                    placeholder="+593 98 454 3784"
                     className="w-full pl-10 pr-4 py-2.5 rounded-xl border border-slate-200 text-sm focus:outline-none focus:border-[#B8860B] focus:ring-2 focus:ring-[#B8860B]/20 transition-all font-medium"
                   />
                   <Phone className="w-4 h-4 text-slate-400 absolute left-3.5 top-3" />

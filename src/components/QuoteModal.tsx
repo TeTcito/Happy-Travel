@@ -264,7 +264,7 @@ _Enviado desde el cotizador web de Happy Travel._`;
               <input
                 type="tel"
                 required
-                placeholder="Ej. +57 312 000 0000"
+                placeholder="Ej. +593 98 000 0000"
                 value={clientPhone}
                 onChange={(e) => setClientPhone(e.target.value)}
                 className="w-full bg-slate-50 border border-slate-200 rounded-xl px-4 py-2.5 text-xs sm:text-sm text-slate-900 placeholder-slate-400 focus:outline-none focus:border-amber-500 focus:bg-white transition-colors"

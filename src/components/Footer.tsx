@@ -2,6 +2,7 @@ import React from 'react';
 import type { TabType } from '../types';
 import { COMPANY_INFO } from '../data/mockData';
 import { ScrollReveal } from './ScrollReveal';
+import { SocialLinks } from './SocialLinks';
 import { 
   Phone, 
   Mail, 
@@ -53,6 +54,13 @@ export const Footer: React.FC<FooterProps> = ({ setActiveTab, onOpenQuote }) => 
                   <Sparkles className="w-3.5 h-3.5 text-black" />
                   <span>Cotizar Trayecto Directo</span>
                 </button>
+              </div>
+
+              <div className="pt-2 space-y-2">
+                <p className="text-[11px] font-semibold uppercase tracking-wider text-slate-400">
+                  Síguenos · <span className="text-amber-400 normal-case tracking-normal">{COMPANY_INFO.social.handle}</span>
+                </p>
+                <SocialLinks variant="dark" size="sm" />
               </div>
             </ScrollReveal>
           </div>
@@ -123,13 +131,13 @@ export const Footer: React.FC<FooterProps> = ({ setActiveTab, onOpenQuote }) => 
                 </div>
                 <div className="flex items-center gap-2">
                   <Phone className="w-4 h-4 text-amber-500 shrink-0" />
-                  <a href={`tel:${COMPANY_INFO.phone}`} className="hover:text-amber-400 text-slate-300 font-medium transition-colors">
+                  <a href={`tel:${COMPANY_INFO.phoneHref}`} className="hover:text-amber-400 text-slate-300 font-medium transition-colors">
                     {COMPANY_INFO.phone}
                   </a>
                 </div>
                 <div className="flex items-center gap-2">
                   <Mail className="w-4 h-4 text-amber-500 shrink-0" />
-                  <a href={`mailto:${COMPANY_INFO.email}`} className="hover:text-amber-400 text-slate-300 font-medium transition-colors">
+                  <a href={`mailto:${COMPANY_INFO.email}`} className="hover:text-amber-400 text-slate-300 font-medium transition-colors break-all">
                     {COMPANY_INFO.email}
                   </a>
                 </div>

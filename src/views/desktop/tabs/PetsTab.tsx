@@ -1,5 +1,7 @@
 import React from 'react';
 import { ScrollReveal } from '../../../components/ScrollReveal';
+import { SocialLinks } from '../../../components/SocialLinks';
+import { COMPANY_INFO } from '../../../data/mockData';
 import { 
   ArrowRight,
   Camera,
@@ -538,7 +540,7 @@ export const PetsTab: React.FC<PetsTabProps> = ({ onOpenQuote }) => {
       </section>
 
       {/* =========================================================================
-          SECCIÓN NUEVA 3: SIGUE NUESTRAS AVENTURAS (@happytravel.pets)
+          SECCIÓN NUEVA 3: SIGUE NUESTRAS AVENTURAS (@happytravel.ec593)
           - Imágenes en alta resolución nítidas de perros Y gatos
           - Galería fluida de 6 fotografías
       ========================================================================= */}
@@ -546,18 +548,26 @@ export const PetsTab: React.FC<PetsTabProps> = ({ onOpenQuote }) => {
         
         {/* Cabecera de la Galería */}
         <div className="flex flex-wrap items-center justify-between gap-3 mb-6">
-          <div className="flex items-center gap-2">
+          <div className="flex flex-wrap items-center gap-2">
             <h3 className="font-serif text-xl sm:text-2xl font-bold text-slate-900">
               Sigue Nuestras Aventuras
             </h3>
-            <span className="text-xs sm:text-sm font-semibold text-amber-700 bg-amber-50 px-2.5 py-0.5 rounded-full border border-amber-200">
-              @happytravel.pets
-            </span>
+            <a
+              href={COMPANY_INFO.social.instagram}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-xs sm:text-sm font-semibold text-amber-700 bg-amber-50 hover:bg-amber-100 px-2.5 py-0.5 rounded-full border border-amber-200 transition-colors"
+            >
+              {COMPANY_INFO.social.handle}
+            </a>
           </div>
 
-          <p className="text-xs text-slate-500 font-medium hidden sm:block">
-            Momentos reales de nuestros consentidos en carretera
-          </p>
+          <div className="flex items-center gap-3">
+            <p className="text-xs text-slate-500 font-medium hidden md:block">
+              Momentos reales de nuestros consentidos en carretera
+            </p>
+            <SocialLinks variant="subtle" size="sm" />
+          </div>
         </div>
 
         {/* Grid de 6 Fotos de Aventuras (Perros y Gatos en Ultra HD) */}
